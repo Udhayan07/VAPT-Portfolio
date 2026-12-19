@@ -1,0 +1,9 @@
+# Nmap 7.99 scan initiated Sat Dec 19 02:04:34 2026 as: /usr/lib/nmap/nmap --privileged -p135 --script msrpc-enum -oN /home/kali/VAPT-Portfolio/Network-Assessment/evidence/rpc-enumeration.txt [PRIVATE IP REDACTED]
+Nmap scan report for [PRIVATE IP REDACTED]
+Host is up (0.00078s latency).
+
+PORT    STATE SERVICE
+135/tcp open  msrpc
+MAC Address: [MAC REDACTED] (VMware)
+
+# Nmap done at Sat Dec 19 02:04:35 2026 -- 1 IP address (1 host up) scanned in 0.71 seconds

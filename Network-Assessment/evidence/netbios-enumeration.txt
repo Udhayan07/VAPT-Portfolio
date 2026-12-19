@@ -1,0 +1,19 @@
+# Nmap 7.99 scan initiated Sat Dec 19 02:04:18 2026 as: /usr/lib/nmap/nmap --privileged -p139 --script nbstat -oN /home/kali/VAPT-Portfolio/Network-Assessment/evidence/netbios-enumeration.txt [PRIVATE IP REDACTED]
+Nmap scan report for [PRIVATE IP REDACTED]
+Host is up (0.00060s latency).
+
+PORT    STATE SERVICE
+139/tcp open  netbios-ssn
+MAC Address: [MAC REDACTED] (VMware)
+
+Host script results:
+| nbstat: NetBIOS name: [HOSTNAME REDACTED], NetBIOS user: <unknown>, NetBIOS MAC: [MAC REDACTED] (VMware)
+| Names:
+|   [HOSTNAME REDACTED]<00>   Flags: <unique><active>
+|   [REDACTED]<00>        Flags: <group><active>
+|   [HOSTNAME REDACTED]<20>   Flags: <unique><active>
+|   [REDACTED]<1e>        Flags: <group><active>
+|   [REDACTED]<1d>        Flags: <unique><active>
+|_  \x01\x02__MSBROWSE__\x02<01>  Flags: <group><active>
+
+# Nmap done at Sat Dec 19 02:04:19 2026 -- 1 IP address (1 host up) scanned in 0.74 seconds
